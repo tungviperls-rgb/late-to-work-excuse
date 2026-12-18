@@ -1,69 +1,39 @@
-# One Line: The Funniest Excuse for Being Late to Work — v3 variants
+# Internal variants — late-to-work excuse v4
 
-Gate: 160 characters. Internal target: ≤155 characters AND ≤155 bytes
-(at least 5 of margin on both counts); one-line jokes aim for 82–160 bytes,
-length is a ceiling, not a fill target.
+Gate: 160 characters. Internal safe limit: at most 155 characters AND at
+most 155 bytes. All variants are pure ASCII, so character count equals byte
+count. Twenty genuinely different mechanisms competed; only the winner is
+submitted. Earlier mechanisms (parking-lot arrival/entry times, Mrs. Chen's
+ladder and tea) were excluded before this round.
 
-Criteria: one concrete scene, a second person who causes the consequence,
-specific detail (name/number/time) without piling it up, and a short
-reversing closer.
+| # | Characters | Bytes | Variant | Verdict |
+|---|---:|---:|---|---|
+| 1 | 110 | 110 | Sorry, at 8:39 I fished a bride's veil from a puddle; by 9:10 I was in 40 wedding photos, holding her bouquet. | **WINNER** (revised after first run: opening "Sorry," makes it a spoken excuse to the boss, not a narration) — one scene, the bride's gratitude escalates a 10-second rescue into joining the wedding; two timestamps, a counted 40 photos, and the bouquet as physical evidence; the closer reverses helper into participant. |
+| 2 | 123 | 123 | At 8:47 my neighbor Mr. Patel asked me to jump-start his car; his battery died, mine did too, so we both walked in at 9:20. | Runner-up; clean cause and effect, but a familiar dead-battery excuse and no visual evidence. |
+| 3 | 115 | 115 | My toddler flushed my badge at 8:38; security let me in at 9:12 after checking the photo of me holding the plunger. | Strong image; the security-photo logic needs a beat too long to land. |
+| 4 | 119 | 119 | At 8:36, Grandma video-called to show her new phone; by 9:10 she'd taught herself screenshots, all of my panicked face. | Warm reversal, but Grandma learning screenshots does not clearly cause the delay. |
+| 5 | 102 | 102 | The barista wrote 'Late Guy' on my cup at 8:58; I waited 20 minutes because I refused to answer to it. | Funny pride gag; the narrator causes his own lateness, weakening the excuse. |
+| 6 | 106 | 106 | At 8:28, a kid asked me to reach his kite; by 9:07 I was in the tree, he had my phone, and he was filming. | Good role reversal; being stuck in a tree for 39 minutes strains belief. |
+| 7 | 124 | 124 | My cat sat on my laptop at 8:37 and sent 'per my last email' to my boss; I spent until 9:09 writing the apology it deserved. | Relatable office humor; no second person and the delay is self-imposed. |
+| 8 | 119 | 119 | A pigeon stole my badge at 8:51; I chased it two blocks, got it back, and arrived at 9:18 wearing its feather as proof. | Vivid evidence; animal-chase excuses are a crowded family. |
+| 9 | 115 | 115 | At 8:42 the bus driver stopped for a duck family; by 9:11 we'd adopted the slowest duckling and named him Deadline. | Charming, but the adoption does not explain 29 lost minutes. |
+| 10 | 111 | 111 | My brother borrowed my shoes at 7:50 and returned one at 8:55; I hopped in at 9:16, still waiting for the left. | Clear visual; why he returned only one shoe is unexplained. |
+| 11 | 102 | 102 | My dentist's 8:30 'five-minute check' ended at 9:12 with one numb cheek and a note excusing the drool. | Concrete evidence; appointment overruns are a standard excuse. |
+| 12 | 105 | 105 | A street magician borrowed my watch at 8:44; it reappeared at 9:15 in my pocket, set twenty minutes slow. | Neat trick; the narrator still had 31 minutes unaccounted for. |
+| 13 | 125 | 125 | I helped my neighbor move a couch at 8:25; we wedged it in my doorway, so I climbed out the window and still beat it to work. | Physical comedy; the final comparison lands softer than the wedding escalation. |
+| 14 | 100 | 100 | My alarm worked, my son didn't: he hid in my briefcase at 8:40, and school drop-off took until 9:13. | Compact; a child fitting in a briefcase reads as a cartoon, not an excuse. |
+| 15 | 115 | 115 | I held the elevator for Mr. Brooks at 8:56; he pressed every floor to 'check something,' then got out at the lobby. | Recognizable annoyance; no arrival time, so the lateness is unmeasured. |
+| 16 | 110 | 110 | My 4-year-old hid my car keys in her toy oven at 8:31; by 9:05 I'd baked three cupcakes and still had no keys. | Sweet scene; hidden-keys is a well-worn mechanism. |
+| 17 | 120 | 120 | I stopped to return Mrs. Lopez's escaped parrot at 8:44; it bit my tie and repeated 'I'm late' until we arrived at 9:17. | Talking-parrot gag is cute but predictable once the parrot appears. |
+| 18 | 114 | 114 | At 8:35 I helped a tourist named Sven find the station; he followed me to work to say thanks, so I hid until 9:14. | Hiding from gratitude is funny; the motive to hide is thin. |
+| 19 | 94 | 94 | My wife asked at 8:29 if her dress made her look late; every answer I tried added ten minutes. | Shortest and punchy, but a stock marital joke with no evidence. |
+| 20 | 104 | 104 | I gave my seat to a woman at 8:40; she thanked me, sat down, then asked me to hold her twins until 9:15. | Kindness punished; holding twins on transit for 35 minutes is unclear. |
 
-Banned premises (already submitted, not reused):
-- v1: arriving late after rehearsing the excuse in the parking lot.
-- v2: "Sorry, I was in the parking lot at 8:40; one email later I walked
-  in at 9:23 — I arrived early, I just entered late." (116 chars / 118 bytes)
-- Also avoided: every mechanism tried in the v2 variant pool (shoes by the
-  door, punctual bus, parking spot, GPS, snooze math, cat on keys, washed
-  jeans, forgotten laptop, alarm union, 5 a.m. club, elevator floors,
-  ironing, toddler's shoe, locked out, park dogs, coffee spill loop,
-  productivity reading, calendar boss, badge jacket).
+## Why the winner beats v3
 
-Scoring: H = humor, F = freshness, V = believable voice to a boss,
-D = specific detail, R = reversal. Each 1–5, total /25.
-
-| # | Mechanism | Line | H | F | V | D | R | Total |
-|---|-----------|------|---|---|---|---|---|-------|
-| 1 | Politeness trap: neighbor abandons you holding her ladder | Sorry, Mrs. Chen asked me to hold her ladder for just a minute at 8:52; by 9:17 I was still holding it — she'd gone inside for tea. | 5 | 5 | 5 | 5 | 5 | 25 |
-| 2 | One merge becomes a street-wide invitation | Sorry, I let one car merge at 8:47; by 9:12 the whole street had accepted my invitation. | 5 | 5 | 4 | 4 | 5 | 23 |
-| 3 | Helped grandmother steals your bus seat | Sorry, I helped Mrs. Lee cross the street at 8:50; she thanked me, sprinted for my bus, and waved from my seat. | 5 | 4 | 4 | 5 | 5 | 23 |
-| 4 | Holding the door becomes a staffing job | Sorry, I held the door for one coworker at 8:57; 34 people later, I was no longer entering — I was staffing the entrance. | 5 | 4 | 5 | 5 | 4 | 23 |
-| 5 | Crossing guard detains you class after class | Sorry, the crossing guard stopped me at 8:48 for one class; three classes later I was an honorary fourth grader. | 5 | 5 | 4 | 5 | 4 | 23 |
-| 6 | Jump-starting a stranger kills your own car | Sorry, I jump-started Mr. Alvarez's car at 8:31; his started at 8:34, mine died at 8:35 — I had donated my morning. | 5 | 4 | 5 | 5 | 4 | 23 |
-| 7 | One tourist photo becomes a family album | Sorry, I took one photo for a tourist at 8:53; 27 poses later, I was in their family album. | 4 | 4 | 5 | 5 | 4 | 22 |
-| 8 | Street magician makes 9 a.m. disappear | Sorry, a magician picked me at 8:51; he made my 9 a.m. disappear, then took 20 minutes to bring back my watch. | 5 | 4 | 3 | 5 | 5 | 22 |
-| 9 | Barista's wrong name becomes your identity | Sorry, the barista called "Brian" at 8:44; I waited 19 minutes to learn Brian's latte was mine and Brian was me. | 4 | 4 | 5 | 5 | 4 | 22 |
-| 10 | Landlord's quick fix dismantles your morning | Sorry, my landlord came to fix a drip at 8:30; by 9:10 he had shut off my water, borrowed my wrench, and left for parts. | 4 | 4 | 5 | 5 | 3 | 21 |
-| 11 | Asking the time becomes a life story | Sorry, an old man asked me the time at 8:49; by 9:15 I knew his war, his wife, and why 8:49 mattered. | 4 | 4 | 5 | 5 | 3 | 21 |
-| 12 | Rescued kid's mother reassigns you as babysitter | Sorry, I found a lost kid's mom at 9:05; she thanked me, then asked me to watch him while she got the car. | 4 | 4 | 5 | 4 | 4 | 21 |
-| 13 | Neighbor's dog commutes better than you | Sorry, my neighbor's dog followed me to the station at 8:40; I walked him home twice — he commutes better than I do. | 4 | 3 | 5 | 5 | 4 | 21 |
-| 14 | Returning a glove becomes a six-block chase | Sorry, I picked up a dropped glove at 8:46; its owner was on a bike, so kindness chased him six blocks. | 4 | 4 | 4 | 5 | 3 | 20 |
-| 15 | Reading a lease becomes three unpaid jobs | Sorry, Mrs. Park asked me to read her lease at 8:51; by 9:18 I was her translator, her lawyer, and her ride home. | 4 | 4 | 4 | 5 | 3 | 20 |
-| 16 | Holding the elevator announces boarding | Sorry, I held the elevator for one man at 8:58; his whole department arrived like I had announced boarding. | 4 | 3 | 5 | 4 | 4 | 20 |
-| 17 | Lemonade stand recruits you to its board | Sorry, a kid sold me lemonade at 8:47; by 9:10 I had tasted three flavors, met his investors, and joined the board. | 5 | 4 | 3 | 5 | 3 | 20 |
-| 18 | A wave through the bus window becomes your exit | Sorry, I waved to Ana through the bus window at 8:50; the driver stopped and waited — my hello became my exit. | 4 | 4 | 4 | 5 | 3 | 20 |
-| 19 | Dentist's "five minutes" has a waiting room | Sorry, the dentist's desk said "five minutes" at 8:40; at 9:15 I learned her five minutes came with a waiting room. | 3 | 3 | 5 | 5 | 3 | 19 |
-| 20 | Street sweeper herds you block after block | Sorry, I stepped aside for a street sweeper at 8:49; it followed me three blocks, cleaning exactly where I needed to stand. | 4 | 4 | 3 | 5 | 3 | 19 |
-
-## Winner: #1
-
-> Sorry, Mrs. Chen asked me to hold her ladder for just a minute at 8:52; by 9:17 I was still holding it — she'd gone inside for tea.
-
-Why it wins the internal pool:
-- One concrete, instantly visual scene: a person still gripping a ladder
-  25 minutes after "just a minute," while its owner is indoors with tea.
-- A named second person (Mrs. Chen) causes the whole consequence; the
-  speaker's only fault is politeness, which reads as a real voice to a boss.
-- Two precise timestamps (8:52, 9:17) quantify the betrayal without
-  piling up detail — name, promise, times, tea. Nothing else.
-- The closer reverses the setup: the helper is the one left holding
-  everything, and "gone inside for tea" lands as the final image.
-
-Why it beats the submitted v2 clearly:
-- v2's laugh is a verbal paradox ("arrived early, entered late") about
-  sitting still in a car answering email — clever, but static and abstract.
-- v3 is a physical-comedy story with a second character, a broken promise
-  ("just a minute" vs. 25 minutes), and a betrayal punchline (tea). In a
-  pairwise "funniest excuse" vote, a scene you can picture beats a wordplay
-  you have to parse.
-- Completely new mechanism: no parking lot, no email, no rehearsing —
-  nothing shared with v1 or v2 beyond the apologetic "Sorry," opening.
+V3 (Mrs. Chen's ladder, tea) is a gentle single-note gag: she leaves, he
+waits. The winner escalates in stages the reader can picture — veil, puddle,
+40 photos, bouquet in hand — and the narrator ends up *inside* the event he
+only meant to help, carrying physical proof into the office. It keeps v3's
+strengths (named-role second person, two precise times) and adds a counted
+detail (40) plus evidence he is still holding, all in fewer characters.
