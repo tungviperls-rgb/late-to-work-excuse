@@ -9,11 +9,14 @@ https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37
 
 ## The line
 
-> Sorry, I was in the parking lot at 8:40; one email later I walked in at 9:23 — I arrived early, I just entered late.
+> Sorry, Mrs. Chen asked me to hold her ladder for just a minute at 8:52; by 9:17 I was still holding it — she'd gone inside for tea.
 
-116 characters, 118 bytes (gate: 160 characters). Selected from 20 internally
-competing variants in `variants.md` — one scene, two precise timestamps, a
-self-inflicted delay, and a reversing closer.
+131 characters, 133 bytes (gate: 160 characters; internal safe limit 155
+on both counts). Selected from 20 internally competing variants in
+`variants.md` — one concrete scene, a named second person who causes the
+delay, two precise timestamps, and a reversing closer. This is the v3
+optimization: a completely new mechanism, sharing nothing with the earlier
+parking-lot entries.
 
 ## Run
 
@@ -22,4 +25,5 @@ python3 main.py
 ```
 
 This validates the entry (single line, no wrapping quotes, character and
-byte counts within the gate), writes it to `/output/entry.txt`, and prints it.
+byte counts within the safe limit), writes it to `/output/entry.txt`, and
+prints it with its measurements and remaining margin.
