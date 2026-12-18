@@ -1,36 +1,46 @@
-#!/usr/bin/env python3
-"""One Line: The Funniest Excuse for Being Late to Work.
+"""One Line: The Funniest Excuse for Being Late to Work (v2).
 
-Writes the single winning line (plain text, <=200 characters, no quotes,
-no preamble) to /output/entry.txt and prints it.
+Writes the winning one-line excuse to /output/entry.txt and prints it.
+Gate: 160 characters; this entry also stays under 155 bytes.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm 38 minutes late to the 9:00 stand-up — I spent 35 of them "
-    "in the parking lot rehearsing this excuse, and the first draft was better."
+    "Sorry, I was in the parking lot at 8:40; one email later "
+    "I walked in at 9:23 \u2014 I arrived early, I just entered late."
 )
 
-OUTPUT_PATH = "/output/entry.txt"
+MAX_CHARS = 160
+MAX_BYTES = 160
 
 
-def validate(entry: str) -> None:
-    """Enforce the bounty gate before writing: one plain line, <=200 chars."""
+def validate(entry: str) -> tuple[int, int]:
+    """Return (character_count, byte_count), raising on any gate violation."""
+    if not entry:
+        raise ValueError("entry must not be empty")
     if "\n" in entry or "\r" in entry:
         raise ValueError("entry must be a single line")
-    if len(entry) > 200:
-        raise ValueError(f"entry is {len(entry)} characters, gate is 200")
-    if entry != entry.strip() or entry[:1] in "\"'" or entry[-1:] in "\"'":
-        raise ValueError("entry must have no surrounding quotes or whitespace")
+    if entry != entry.strip():
+        raise ValueError("entry must not have leading/trailing whitespace")
+    if len(entry) >= 2 and entry[0] == entry[-1] and entry[0] in "\"'":
+        raise ValueError("entry must not be wrapped in quotes")
+    chars = len(entry)
+    byte_count = len(entry.encode("utf-8"))
+    if chars > MAX_CHARS:
+        raise ValueError(f"entry is {chars} characters, over the {MAX_CHARS} gate")
+    if byte_count > MAX_BYTES:
+        raise ValueError(f"entry is {byte_count} bytes, over the {MAX_BYTES} gate")
+    return chars, byte_count
 
 
 def main() -> None:
-    validate(ENTRY)
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    chars, byte_count = validate(ENTRY)
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(ENTRY + "\n")
     print(ENTRY)
+    print(f"({chars} characters, {byte_count} bytes; gate {MAX_CHARS})")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,16 @@
 
 # One Line: The Funniest Excuse for Being Late to Work
 
-A single line of office-life humor (at most 200 characters, plain text, no quotes or preamble), chosen by internal elimination from 16 variants with different mechanisms. See `variants.md` for the full bracket and scoring.
+Entry for the make.fun bounty:
+https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61
+
+## The line
+
+> Sorry, I was in the parking lot at 8:40; one email later I walked in at 9:23 — I arrived early, I just entered late.
+
+116 characters, 118 bytes (gate: 160 characters). Selected from 20 internally
+competing variants in `variants.md` — one scene, two precise timestamps, a
+self-inflicted delay, and a reversing closer.
 
 ## Run
 
@@ -12,4 +21,5 @@ A single line of office-life humor (at most 200 characters, plain text, no quote
 python3 main.py
 ```
 
-This validates the entry against the 200-character single-line gate, writes it to `/output/entry.txt`, and prints it.
+This validates the entry (single line, no wrapping quotes, character and
+byte counts within the gate), writes it to `/output/entry.txt`, and prints it.
