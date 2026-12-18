@@ -4,27 +4,43 @@
 
 # One Line: The Funniest Excuse for Being Late to Work
 
-Entry for the make.fun bounty:
-https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61
+Entry for the make.fun bounty
+[u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61).
 
 ## The line
 
-> Sorry, at 8:39 I fished a bride's veil from a puddle; by 9:10 I was in 40 wedding photos, holding her bouquet.
+> Dad video-called at 8:37 to show off one tomato, flipped the camera wrong, and gave me a 31-minute tour of his ceiling.
 
-110 characters, 110 bytes (gate: 160 characters; internal safe limit 155
-on both counts). Selected from 20 internally competing variants in
-`variants.md` — one concrete scene, a second person whose gratitude causes
-the delay, two precise timestamps, a counted 40 photos, and the bouquet as
-physical evidence. This v4 optimization uses a completely new mechanism,
-sharing nothing with the earlier parking-lot or ladder entries.
+- Characters: 119 (gate 160, safety cap 155)
+- Bytes (UTF-8): 119 (gate 160, safety cap 155)
+- Lines: exactly 1
 
-## Run
+## Why this one
 
-```bash
+Twenty-two genuinely different variants competed internally (see
+`variants.md`); this was the winner. The joke is a single disproportion:
+one tomato, proudly announced at 8:37, turns into a 31-minute tour of a
+ceiling because Dad flipped the camera the wrong way. Dad is the second
+person who causes the delay, the arithmetic quietly lands the narrator
+past 9:00, and the last word reverses the whole scene — the garden tour
+never showed the garden. Nothing is padded to fill the character budget;
+the line stops as soon as the twist lands.
+
+## Run it
+
+```sh
 python3 main.py
 ```
 
-This validates the entry (single line, no wrapping quotes, character and
-byte counts within the safe limit), writes it to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to `./output/entry.txt`),
-and prints it with its measurements.
+`main.py` uses only the standard library. It validates that the entry is
+one line within 155 characters and 155 bytes, writes it to `entry.txt`
+inside `$MAKEFUN_OUTPUT_DIR` (falling back to `./output/entry.txt`) with
+mode 0644, reads the file back to prove the write is exact, and prints
+the character and byte counts.
+
+## Files
+
+- `main.py` — writes and validates the entry line.
+- `variants.md` — the 22 internal variants and why this one won.
+- `LICENSE` — MIT.
+- `.makefun/owner.json` — payout wallet for the entry.

@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Write the one-line late-to-work excuse entry.
+"""Write the winning one-line excuse for being late to work.
 
-The entry is a single ASCII line, validated against an internal safe limit
-of 155 characters and 155 bytes (the bounty gate is 160 characters), then
-written deterministically to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to
-./output/entry.txt when the variable is unset.
+The entry is a single English line. It is written to entry.txt inside
+$MAKEFUN_OUTPUT_DIR when that variable is set, otherwise ./output/.
+Standard library only.
 """
 
 import os
@@ -13,45 +12,55 @@ import sys
 from pathlib import Path
 
 ENTRY = (
-    "Sorry, at 8:39 I fished a bride's veil from a puddle; "
-    "by 9:10 I was in 40 wedding photos, holding her bouquet."
+    "Dad video-called at 8:37 to show off one tomato, flipped the camera "
+    "wrong, and gave me a 31-minute tour of his ceiling."
 )
-SAFE_LIMIT = 155
+
+# Contest gate is 160; keep a safety margin on both measures.
+MAX_CHARS = 155
+MAX_BYTES = 155
 
 
-def validate(entry: str) -> tuple[int, int]:
-    """Return (characters, bytes), raising ValueError if the line is unsafe."""
-    if not entry or entry != entry.strip():
-        raise ValueError("entry must be non-empty with no surrounding space")
-    if "\n" in entry or "\r" in entry:
+def validate(text: str) -> tuple[int, int]:
+    """Return (character count, byte count) or raise ValueError."""
+    if not text:
+        raise ValueError("entry is empty")
+    if "\n" in text or "\r" in text:
         raise ValueError("entry must be exactly one line")
-    if entry[0] in "\"'" and entry[-1] == entry[0]:
-        raise ValueError("entry must not be wrapped in quotes")
-    characters = len(entry)
-    byte_count = len(entry.encode("utf-8"))
-    if characters > SAFE_LIMIT or byte_count > SAFE_LIMIT:
-        raise ValueError(
-            f"entry is {characters} characters / {byte_count} bytes; "
-            f"safe limit is {SAFE_LIMIT} on both counts"
-        )
-    return characters, byte_count
+    chars = len(text)
+    nbytes = len(text.encode("utf-8"))
+    if chars > MAX_CHARS:
+        raise ValueError(f"entry is {chars} characters, over {MAX_CHARS}")
+    if nbytes > MAX_BYTES:
+        raise ValueError(f"entry is {nbytes} bytes, over {MAX_BYTES}")
+    return chars, nbytes
 
 
-def output_path() -> Path:
-    configured = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    directory = Path(configured) if configured else Path.cwd() / "output"
-    return directory / "entry.txt"
+def output_dir() -> Path:
+    configured = os.environ.get("MAKEFUN_OUTPUT_DIR", "").strip()
+    if configured:
+        return Path(configured)
+    return Path.cwd() / "output"
 
 
 def main() -> int:
-    characters, byte_count = validate(ENTRY)
-    destination = output_path()
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(ENTRY + "\n", encoding="utf-8", newline="\n")
-    os.chmod(destination, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
-    print(ENTRY)
-    print(f"{characters} characters, {byte_count} bytes (safe limit {SAFE_LIMIT})")
-    print(f"wrote {destination}")
+    chars, nbytes = validate(ENTRY)
+    target_dir = output_dir()
+    target_dir.mkdir(parents=True, exist_ok=True)
+    target = target_dir / "entry.txt"
+    target.write_text(ENTRY + "\n", encoding="utf-8")
+    os.chmod(target, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
+    # Read the file back and prove it holds exactly the validated line,
+    # so a truncated or altered write can never pass silently.
+    written = target.read_text(encoding="utf-8")
+    if written != ENTRY + "\n":
+        raise ValueError("entry.txt does not match the validated entry")
+    if stat.S_IMODE(target.stat().st_mode) != 0o644:
+        raise ValueError("entry.txt mode is not 0644")
+    print(f"entry: {ENTRY}")
+    print(f"characters: {chars}")
+    print(f"bytes: {nbytes}")
+    print(f"written: {target}")
     return 0
 
 

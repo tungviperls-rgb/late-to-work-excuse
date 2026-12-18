@@ -1,39 +1,91 @@
-# Internal variants — late-to-work excuse v4
+# Internal variants — One Line: The Funniest Excuse for Being Late to Work (v5)
 
-Gate: 160 characters. Internal safe limit: at most 155 characters AND at
-most 155 bytes. All variants are pure ASCII, so character count equals byte
-count. Twenty genuinely different mechanisms competed; only the winner is
-submitted. Earlier mechanisms (parking-lot arrival/entry times, Mrs. Chen's
-ladder and tea) were excluded before this round.
+Gate: 160 characters. Safety target: at most 155 characters AND 155 bytes,
+aiming for 82-150. Every variant below is one line, one scene, one short
+reversing closer, with at least two specific details (a name, number, time,
+or piece of evidence). Length is a ceiling, not a fill target.
 
-| # | Characters | Bytes | Variant | Verdict |
-|---|---:|---:|---|---|
-| 1 | 110 | 110 | Sorry, at 8:39 I fished a bride's veil from a puddle; by 9:10 I was in 40 wedding photos, holding her bouquet. | **WINNER** (revised after first run: opening "Sorry," makes it a spoken excuse to the boss, not a narration) — one scene, the bride's gratitude escalates a 10-second rescue into joining the wedding; two timestamps, a counted 40 photos, and the bouquet as physical evidence; the closer reverses helper into participant. |
-| 2 | 123 | 123 | At 8:47 my neighbor Mr. Patel asked me to jump-start his car; his battery died, mine did too, so we both walked in at 9:20. | Runner-up; clean cause and effect, but a familiar dead-battery excuse and no visual evidence. |
-| 3 | 115 | 115 | My toddler flushed my badge at 8:38; security let me in at 9:12 after checking the photo of me holding the plunger. | Strong image; the security-photo logic needs a beat too long to land. |
-| 4 | 119 | 119 | At 8:36, Grandma video-called to show her new phone; by 9:10 she'd taught herself screenshots, all of my panicked face. | Warm reversal, but Grandma learning screenshots does not clearly cause the delay. |
-| 5 | 102 | 102 | The barista wrote 'Late Guy' on my cup at 8:58; I waited 20 minutes because I refused to answer to it. | Funny pride gag; the narrator causes his own lateness, weakening the excuse. |
-| 6 | 106 | 106 | At 8:28, a kid asked me to reach his kite; by 9:07 I was in the tree, he had my phone, and he was filming. | Good role reversal; being stuck in a tree for 39 minutes strains belief. |
-| 7 | 124 | 124 | My cat sat on my laptop at 8:37 and sent 'per my last email' to my boss; I spent until 9:09 writing the apology it deserved. | Relatable office humor; no second person and the delay is self-imposed. |
-| 8 | 119 | 119 | A pigeon stole my badge at 8:51; I chased it two blocks, got it back, and arrived at 9:18 wearing its feather as proof. | Vivid evidence; animal-chase excuses are a crowded family. |
-| 9 | 115 | 115 | At 8:42 the bus driver stopped for a duck family; by 9:11 we'd adopted the slowest duckling and named him Deadline. | Charming, but the adoption does not explain 29 lost minutes. |
-| 10 | 111 | 111 | My brother borrowed my shoes at 7:50 and returned one at 8:55; I hopped in at 9:16, still waiting for the left. | Clear visual; why he returned only one shoe is unexplained. |
-| 11 | 102 | 102 | My dentist's 8:30 'five-minute check' ended at 9:12 with one numb cheek and a note excusing the drool. | Concrete evidence; appointment overruns are a standard excuse. |
-| 12 | 105 | 105 | A street magician borrowed my watch at 8:44; it reappeared at 9:15 in my pocket, set twenty minutes slow. | Neat trick; the narrator still had 31 minutes unaccounted for. |
-| 13 | 125 | 125 | I helped my neighbor move a couch at 8:25; we wedged it in my doorway, so I climbed out the window and still beat it to work. | Physical comedy; the final comparison lands softer than the wedding escalation. |
-| 14 | 100 | 100 | My alarm worked, my son didn't: he hid in my briefcase at 8:40, and school drop-off took until 9:13. | Compact; a child fitting in a briefcase reads as a cartoon, not an excuse. |
-| 15 | 115 | 115 | I held the elevator for Mr. Brooks at 8:56; he pressed every floor to 'check something,' then got out at the lobby. | Recognizable annoyance; no arrival time, so the lateness is unmeasured. |
-| 16 | 110 | 110 | My 4-year-old hid my car keys in her toy oven at 8:31; by 9:05 I'd baked three cupcakes and still had no keys. | Sweet scene; hidden-keys is a well-worn mechanism. |
-| 17 | 120 | 120 | I stopped to return Mrs. Lopez's escaped parrot at 8:44; it bit my tie and repeated 'I'm late' until we arrived at 9:17. | Talking-parrot gag is cute but predictable once the parrot appears. |
-| 18 | 114 | 114 | At 8:35 I helped a tourist named Sven find the station; he followed me to work to say thanks, so I hid until 9:14. | Hiding from gratitude is funny; the motive to hide is thin. |
-| 19 | 94 | 94 | My wife asked at 8:29 if her dress made her look late; every answer I tried added ten minutes. | Shortest and punchy, but a stock marital joke with no evidence. |
-| 20 | 104 | 104 | I gave my seat to a woman at 8:40; she thanked me, sat down, then asked me to hold her twins until 9:15. | Kindness punished; holding twins on transit for 35 minutes is unclear. |
+Excluded mechanisms from earlier submissions (not reused in any variant):
+v2 arriving early in the car park but entering late, v3 Mrs. Chen holding
+the lift while making tea, v4 retrieving a bridal veil and ending up in
+wedding photos. The winner uses a mechanism none of those touched.
 
-## Why the winner beats v3
+## The 22 variants
 
-V3 (Mrs. Chen's ladder, tea) is a gentle single-note gag: she leaves, he
-waits. The winner escalates in stages the reader can picture — veil, puddle,
-40 photos, bouquet in hand — and the narrator ends up *inside* the event he
-only meant to help, carrying physical proof into the office. It keeps v3's
-strengths (named-role second person, two precise times) and adds a counted
-detail (40) plus evidence he is still holding, all in fewer characters.
+1. "Dad video-called at 8:37 to show off one tomato, flipped the camera wrong, and gave me a 31-minute tour of his ceiling."
+   Mechanism: family video call, wrong-way camera. WINNER — see verdict.
+2. "My 4-year-old hid one shoe at 8:35 as a treasure hunt; the map she drew led to the freezer, where the shoe was frozen solid."
+   Mechanism: child hides clothing. Strong visual, but the frozen shoe
+   needs a second beat to explain and the closer lands softer.
+3. "Google Maps sent me down Elm at 8:36 to save 4 minutes; the marathon there added 38 and a medal I didn't earn."
+   Mechanism: navigation reroute into an event. Clever numbers, but
+   "sent into a marathon" is a familiar traffic-joke shape.
+4. "My husband turned off all 6 of my alarms at 7:58 to let me rest, then woke me at 9:04 with very proud coffee."
+   Mechanism: partner sabotages alarms kindly. Relatable, but alarm
+   excuses are the most crowded territory in this contest.
+5. "My landlord shut the water off at 8:33 mid-shampoo; I reached the office at 9:12 still foaming, so the team calls me Cappuccino."
+   Mechanism: utility cutoff mid-shower. Good image; the nickname closer
+   is cute rather than a reversal.
+6. "My Roomba locked itself in the bathroom at 8:38 and screamed for help; freeing it cost 26 minutes and all my dignity."
+   Mechanism: robot vacuum hostage. Original, but "all my dignity" is a
+   stock closer and the rescue logic is fuzzy.
+7. "My cat sat on my car keys at 8:42 and refused to move until 9:07; the vet says she is fine, I am just trained."
+   Mechanism: pet as gatekeeper. Punchy ending, but cat-on-keys is a
+   well-worn excuse family.
+8. "My phone updated at 8:31, moved my alarm to PM, and congratulated me at 9:10 for waking up naturally."
+   Mechanism: software update. Neat, yet alarm-plus-update jokes are
+   common and the congratulation beat is predictable.
+9. "A moving truck blocked my driveway at 8:29; helping carry one sofa earned me 34 minutes and a second sofa."
+   Mechanism: blocked driveway escalates into labour. The second-sofa
+   escalation is funny but slightly confusing on first read.
+10. "Grandma called at 8:36 to ask if I had eaten; saying yes took 33 minutes, three recipes, and a promise to visit Sunday."
+    Mechanism: grandmother phone call. Warm and true, more smile than laugh.
+11. "Security rejected my badge photo at 8:52 for looking too happy, so I waited 19 minutes to look tired enough to be me."
+    Mechanism: identity check. Very funny, but it rhymes with the v2
+    arrived-but-could-not-enter mechanism, so it is disqualified here.
+12. "My toddler flushed my car keys at 8:41; the plumber fished them out at 9:06 and charged me $140 to be late."
+    Mechanism: child destroys keys. Specific and visual, but the price
+    tag closer is a familiar shape.
+13. "The bus driver stopped at 8:48 for his own birthday cake; 14 passengers sang, and he still logged us as on time."
+    Mechanism: driver celebrates mid-route. Charming, low stakes, the
+    logbook detail needs explaining.
+14. "My smart lock updated at 8:39 and logged me out; support let me in at 9:11 after I proved I lived there."
+    Mechanism: smart-home lockout. Modern, but overlaps the update jokes
+    in variants 8 and 15 and the closer is flat.
+15. "The office printer claimed my badge at 8:50, printed 40 copies of my face, and kept the original as a hostage."
+    Mechanism: printer hostage. Absurd in a good way, but it happens at
+    the office, which weakens the late-to-work premise.
+16. "A neighbour's goat escaped at 8:44; I returned it by 9:02, then had to stay for the apology photo with the goat."
+    Mechanism: escaped farm animal. The photo ending echoes the v4
+    wedding-photo mechanism, so it is cut.
+17. "The delivery man handed me 12 pizzas for No. 9 at 8:40; returning them took 27 minutes and earned me one garlic knot."
+    Mechanism: wrong delivery. The garlic-knot tip is sweet, not a twist.
+18. "My dentist's 8:00 cleaning ended at 9:09 because Dr. Lee found one tooth interesting and called in 3 colleagues to admire it."
+    Mechanism: appointment overruns. Good specifics; "interesting tooth"
+    is amusing but the scene is static.
+19. "Bees moved into my mailbox at 8:44; the beekeeper freed my car keys at 9:13 and left a jar of apology honey."
+    Mechanism: insects seize property. Why the keys were in the mailbox
+    is a hole a pair judge would poke.
+20. "My bike chain snapped outside a bakery at 8:37; the baker fixed it by 9:08 and accepted only a croissant review."
+    Mechanism: breakdown plus kind stranger. Pleasant, no reversal.
+21. "The train conductor held us at 8:51 so a duck family could cross; 9 ducklings later, even he was applauding."
+    Mechanism: wildlife crossing. Cute image, but nobody is at fault and
+    there is no second person causing the delay.
+22. "I chased my hat across Platform 2 at 8:46, caught it at 9:05, and boarded wearing it backwards like a warning."
+    Mechanism: wind-blown clothing chase. Solo mishap, weak closer.
+
+## Verdict
+
+Winner: variant 1.
+
+"Dad video-called at 8:37 to show off one tomato, flipped the camera wrong, and gave me a 31-minute tour of his ceiling."
+
+Why it wins the internal bracket: it is the only variant whose whole joke
+is one disproportion — a single tomato versus a 31-minute ceiling tour —
+so nothing is padded. Dad is the second person who causes the delay, the
+times add up (8:37 plus 31 minutes puts the narrator past 9:00), and the
+final word, "ceiling", is the reversal: the proud garden tour never showed
+the garden. It is on-subject, original against the earlier submissions,
+and tight at 119 characters and 119 bytes, well inside the 155 safety cap.
+Runners-up were variant 2 (frozen shoe) and variant 3 (marathon medal);
+both needed one more explanatory beat than the winner does.
