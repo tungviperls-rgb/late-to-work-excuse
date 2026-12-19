@@ -9,22 +9,22 @@ Entry for the make.fun bounty
 
 ## The line
 
-> Dad video-called at 8:37 to show off one tomato, flipped the camera wrong, and gave me a 31-minute tour of his ceiling.
+> A kid's lemonade stand had no change for my $20 at 8:39, so I worked the stand until I'd earned my $19 back.
 
-- Characters: 119 (gate 160, safety cap 155)
-- Bytes (UTF-8): 119 (gate 160, safety cap 155)
+- Characters: 108 (gate 160, safety cap 155)
+- Bytes (UTF-8): 108 (gate 160, safety cap 155)
 - Lines: exactly 1
 
 ## Why this one
 
-Twenty-two genuinely different variants competed internally (see
-`variants.md`); this was the winner. The joke is a single disproportion:
-one tomato, proudly announced at 8:37, turns into a 31-minute tour of a
-ceiling because Dad flipped the camera the wrong way. Dad is the second
-person who causes the delay, the arithmetic quietly lands the narrator
-past 9:00, and the last word reverses the whole scene — the garden tour
-never showed the garden. Nothing is padded to fill the character budget;
-the line stops as soon as the twist lands.
+Twenty genuinely different variants competed internally (see
+`variants.md`); this was the winner. A customer who pays for lemonade
+with a $20 bill at 8:39 becomes the stand's employee, working a child's
+shift just to earn his own $19 of change back. The kid causes the
+delay, the narrator springs the trap on himself, the arithmetic quietly
+implies a $1 lemonade, and the last word reverses the scene — he was
+never really the customer. Nothing is padded to fill the character
+budget; the line stops as soon as the twist lands.
 
 ## Run it
 
@@ -41,6 +41,6 @@ the character and byte counts.
 ## Files
 
 - `main.py` — writes and validates the entry line.
-- `variants.md` — the 22 internal variants and why this one won.
+- `variants.md` — the 20 internal variants and why this one won.
 - `LICENSE` — MIT.
 - `.makefun/owner.json` — payout wallet for the entry.

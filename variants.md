@@ -1,91 +1,65 @@
-# Internal variants — One Line: The Funniest Excuse for Being Late to Work (v5)
+# Internal variants — late-to-work excuse v6
 
-Gate: 160 characters. Safety target: at most 155 characters AND 155 bytes,
-aiming for 82-150. Every variant below is one line, one scene, one short
-reversing closer, with at least two specific details (a name, number, time,
-or piece of evidence). Length is a ceiling, not a fill target.
+Gate: 160 characters. Safety cap used here: at most 155 characters AND
+155 UTF-8 bytes. Length is a ceiling, not a target; every variant below
+lands between 102 and 134 characters and stops when its twist lands.
 
-Excluded mechanisms from earlier submissions (not reused in any variant):
-v2 arriving early in the car park but entering late, v3 Mrs. Chen holding
-the lift while making tea, v4 retrieving a bridal veil and ending up in
-wedding photos. The winner uses a mechanism none of those touched.
+Scoring used for the internal competition: one scene, one reversing
+twist in the final words, a second person who causes the delay, specific
+detail (a name, a number, a time, or a piece of evidence) without
+piling details up, and a first-person voice.
 
-## The 22 variants
+Mechanisms already used by earlier versions of this entry were excluded
+before writing: the parking-lot/email arrival, Mrs. Chen holding the
+elevator to make tea, the bride's veil and the wedding photos, and
+Dad's video call that became a ceiling tour. None of the variants below
+reuses those mechanisms.
 
-1. "Dad video-called at 8:37 to show off one tomato, flipped the camera wrong, and gave me a 31-minute tour of his ceiling."
-   Mechanism: family video call, wrong-way camera. WINNER — see verdict.
-2. "My 4-year-old hid one shoe at 8:35 as a treasure hunt; the map she drew led to the freezer, where the shoe was frozen solid."
-   Mechanism: child hides clothing. Strong visual, but the frozen shoe
-   needs a second beat to explain and the closer lands softer.
-3. "Google Maps sent me down Elm at 8:36 to save 4 minutes; the marathon there added 38 and a medal I didn't earn."
-   Mechanism: navigation reroute into an event. Clever numbers, but
-   "sent into a marathon" is a familiar traffic-joke shape.
-4. "My husband turned off all 6 of my alarms at 7:58 to let me rest, then woke me at 9:04 with very proud coffee."
-   Mechanism: partner sabotages alarms kindly. Relatable, but alarm
-   excuses are the most crowded territory in this contest.
-5. "My landlord shut the water off at 8:33 mid-shampoo; I reached the office at 9:12 still foaming, so the team calls me Cappuccino."
-   Mechanism: utility cutoff mid-shower. Good image; the nickname closer
-   is cute rather than a reversal.
-6. "My Roomba locked itself in the bathroom at 8:38 and screamed for help; freeing it cost 26 minutes and all my dignity."
-   Mechanism: robot vacuum hostage. Original, but "all my dignity" is a
-   stock closer and the rescue logic is fuzzy.
-7. "My cat sat on my car keys at 8:42 and refused to move until 9:07; the vet says she is fine, I am just trained."
-   Mechanism: pet as gatekeeper. Punchy ending, but cat-on-keys is a
-   well-worn excuse family.
-8. "My phone updated at 8:31, moved my alarm to PM, and congratulated me at 9:10 for waking up naturally."
-   Mechanism: software update. Neat, yet alarm-plus-update jokes are
-   common and the congratulation beat is predictable.
-9. "A moving truck blocked my driveway at 8:29; helping carry one sofa earned me 34 minutes and a second sofa."
-   Mechanism: blocked driveway escalates into labour. The second-sofa
-   escalation is funny but slightly confusing on first read.
-10. "Grandma called at 8:36 to ask if I had eaten; saying yes took 33 minutes, three recipes, and a promise to visit Sunday."
-    Mechanism: grandmother phone call. Warm and true, more smile than laugh.
-11. "Security rejected my badge photo at 8:52 for looking too happy, so I waited 19 minutes to look tired enough to be me."
-    Mechanism: identity check. Very funny, but it rhymes with the v2
-    arrived-but-could-not-enter mechanism, so it is disqualified here.
-12. "My toddler flushed my car keys at 8:41; the plumber fished them out at 9:06 and charged me $140 to be late."
-    Mechanism: child destroys keys. Specific and visual, but the price
-    tag closer is a familiar shape.
-13. "The bus driver stopped at 8:48 for his own birthday cake; 14 passengers sang, and he still logged us as on time."
-    Mechanism: driver celebrates mid-route. Charming, low stakes, the
-    logbook detail needs explaining.
-14. "My smart lock updated at 8:39 and logged me out; support let me in at 9:11 after I proved I lived there."
-    Mechanism: smart-home lockout. Modern, but overlaps the update jokes
-    in variants 8 and 15 and the closer is flat.
-15. "The office printer claimed my badge at 8:50, printed 40 copies of my face, and kept the original as a hostage."
-    Mechanism: printer hostage. Absurd in a good way, but it happens at
-    the office, which weakens the late-to-work premise.
-16. "A neighbour's goat escaped at 8:44; I returned it by 9:02, then had to stay for the apology photo with the goat."
-    Mechanism: escaped farm animal. The photo ending echoes the v4
-    wedding-photo mechanism, so it is cut.
-17. "The delivery man handed me 12 pizzas for No. 9 at 8:40; returning them took 27 minutes and earned me one garlic knot."
-    Mechanism: wrong delivery. The garlic-knot tip is sweet, not a twist.
-18. "My dentist's 8:00 cleaning ended at 9:09 because Dr. Lee found one tooth interesting and called in 3 colleagues to admire it."
-    Mechanism: appointment overruns. Good specifics; "interesting tooth"
-    is amusing but the scene is static.
-19. "Bees moved into my mailbox at 8:44; the beekeeper freed my car keys at 9:13 and left a jar of apology honey."
-    Mechanism: insects seize property. Why the keys were in the mailbox
-    is a hole a pair judge would poke.
-20. "My bike chain snapped outside a bakery at 8:37; the baker fixed it by 9:08 and accepted only a croissant review."
-    Mechanism: breakdown plus kind stranger. Pleasant, no reversal.
-21. "The train conductor held us at 8:51 so a duck family could cross; 9 ducklings later, even he was applauding."
-    Mechanism: wildlife crossing. Cute image, but nobody is at fault and
-    there is no second person causing the delay.
-22. "I chased my hat across Platform 2 at 8:46, caught it at 9:05, and boarded wearing it backwards like a warning."
-    Mechanism: wind-blown clothing chase. Solo mishap, weak closer.
+| # | Characters | Bytes | Variant |
+| --- | ---: | ---: | --- |
+| 1 | 108 | 108 | A kid's lemonade stand had no change for my $20 at 8:39, so I worked the stand until I'd earned my $19 back. |
+| 2 | 102 | 102 | A street magician borrowed my watch at 8:36 for one trick and returned it at 9:07, still showing 8:36. |
+| 3 | 110 | 110 | The new security guard rejected my badge at 8:47 because, and I quote, 'that man in the photo looks employed.' |
+| 4 | 119 | 119 | At 8:40 I helped Mr. Alvarez cross the street; he spent 27 minutes teaching me the proper way, then crossed back alone. |
+| 5 | 108 | 108 | A mime trapped me in his invisible box at 8:45, and the crowd booed when I tried to escape through the wall. |
+| 6 | 118 | 118 | My 6-year-old nephew hid my keys at 8:41, then charged me three cookies for a treasure map where X marked my own shoe. |
+| 7 | 122 | 122 | At 8:38 my neighbor's toddler locked us both on the balcony, then waved at the firefighters like she'd planned the rescue. |
+| 8 | 123 | 123 | My carpool driver Dave fell asleep at the 8:42 red light, so I steered us both from the passenger seat with a broom handle. |
+| 9 | 134 | 134 | A lost tourist asked me for directions at 8:35; by 9:10 three strangers were following me because he'd announced I was the tour guide. |
+| 10 | 117 | 117 | At 8:39 my landlord came to fix one drip, shut off the building's water, and handed me a bucket like I was staff now. |
+| 11 | 109 | 109 | The bakery gave my 8:43 order to a man named Greg, and Greg insisted we split it 'like gentlemen' until 9:11. |
+| 12 | 119 | 119 | At 8:37 my neighbor's goat climbed into my car, ate the parking pass, and refused to leave until I chauffeured it home. |
+| 13 | 108 | 108 | My 8:38 bus driver stopped for a duck family, then made us applaud each duckling like it was graduation day. |
+| 14 | 123 | 123 | At 8:42 my neighbor asked me to hold her baby 'for one second'; she fell asleep on me, so her mother tiptoed off to shower. |
+| 15 | 116 | 116 | At 8:41 a pigeon stole my train ticket, and the inspector made me describe the suspect before he would let me board. |
+| 16 | 117 | 117 | My dentist's 8:40 'two-minute polish' ended at 9:18, and I signed in drooling on the sheet while trying to say sorry. |
+| 17 | 120 | 120 | The 8:36 train conductor held the doors for a man with a wedding cake, then appointed me official cake guard until 9:08. |
+| 18 | 117 | 117 | At 8:44 the gym trainer mistook me for his 9 a.m. class and locked the door 'for motivation' until the warm-up ended. |
+| 19 | 118 | 118 | My barista wrote 'oat lately' on my 8:44 cup, and the manager kept me there to judge whether it counted as a prophecy. |
+| 20 | 121 | 121 | At 8:43 a kid challenged me to a staring contest for my bus seat; his grandmother refereed, and she does not allow draws. |
 
-## Verdict
+## Winner
 
-Winner: variant 1.
+Variant 1, at 108 characters and 108 bytes:
 
-"Dad video-called at 8:37 to show off one tomato, flipped the camera wrong, and gave me a 31-minute tour of his ceiling."
+> A kid's lemonade stand had no change for my $20 at 8:39, so I worked the stand until I'd earned my $19 back.
 
-Why it wins the internal bracket: it is the only variant whose whole joke
-is one disproportion — a single tomato versus a 31-minute ceiling tour —
-so nothing is padded. Dad is the second person who causes the delay, the
-times add up (8:37 plus 31 minutes puts the narrator past 9:00), and the
-final word, "ceiling", is the reversal: the proud garden tour never showed
-the garden. It is on-subject, original against the earlier submissions,
-and tight at 119 characters and 119 bytes, well inside the 155 safety cap.
-Runners-up were variant 2 (frozen shoe) and variant 3 (marathon medal);
-both needed one more explanatory beat than the winner does.
+Why it won the internal round:
+
+- One scene and one reversal: a customer buying lemonade becomes the
+  stand's employee, and the final word ("back") closes the trap.
+- The kid is the second person who causes the delay, but the narrator
+  springs the trap on himself by paying with a $20 bill, which makes
+  the excuse funnier than pure bad luck.
+- The arithmetic does quiet work: $20 in, $19 back implies a $1
+  lemonade and a whole shift worked just to recover the change. No
+  extra detail is piled on top of the time and the two amounts.
+- Against the runner-up (variant 2, the magician's frozen watch), the
+  lemonade line has a fuller scene and an active narrator instead of a
+  passive one; against variant 3 (the badge photo that "looks
+  employed"), it explains the lateness itself rather than only the
+  moment of arrival.
+- Against the previous version's ceiling tour, where the narrator only
+  watches someone else's mistake, this version makes the narrator work
+  a child's lemonade stand to undo his own payment — a stronger
+  disproportion and a cleaner final-word reversal.
