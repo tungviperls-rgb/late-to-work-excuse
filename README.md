@@ -9,23 +9,23 @@ Entry for the make.fun bounty
 
 ## The line
 
-> At 8:44 a marathon marshal pinned bib 417 on me by mistake; cheered on by the crowd, I ran 3 miles in my work shoes.
+> A street magician borrowed my watch at 8:38 for one trick; he gave it back at 9:20, still showing 8:38.
 
-- Characters: 116 (gate 160, safety cap 155)
-- Bytes (UTF-8): 116 (gate 160, safety cap 155)
+- Characters: 103 (gate 160, safety cap 155)
+- Bytes (UTF-8): 103 (gate 160, safety cap 155)
 - Lines: exactly 1
 
 ## Why this one
 
-Eighteen genuinely different variants competed internally; this was
-the winner. The scene is instant — a marshal, a bib, a mistake — and
-the marshal is the second person who causes everything that follows.
-The numbers do the specific-detail work without piling up (8:44, bib
-417, 3 miles), the crowd's cheering is what traps him, and "in my
-work shoes" lands the office-versus-marathon collision in the final
-words. The causal chain fully explains the lateness: he physically
-ran 3 miles. Nothing is padded to fill the character budget; the
-line stops as soon as the twist lands.
+Twenty genuinely different variants competed internally; this was
+the winner. The scene is instant — a street magician, a borrowed
+watch, one trick — and the magician is the second person who causes
+the whole delay. The two exact times do the evidence work without
+piling up detail: 8:38 to 9:20 proves 42 minutes gone. The closer
+reverses the return itself, because the watch comes back but its
+time never moved, which is both the proof and the punchline. It was
+the shortest of the finalists; the length budget is a ceiling, not a
+target, so the line stops the moment the twist lands.
 
 ## Run it
 
@@ -35,9 +35,10 @@ python3 main.py
 
 `main.py` uses only the standard library. It validates that the entry
 is one line within 155 characters and 155 bytes, prints it, and
-writes it to `entry.txt` and `output.txt` inside
-`$MAKEFUN_OUTPUT_DIR` (falling back to `./output/`) with mode 0644,
-then reads both files back to prove the writes are exact.
+writes it as the sole line of `entry.txt` inside
+`$MAKEFUN_OUTPUT_DIR` when set, else `/output/` when that directory
+exists, else the current directory. The written file is read back
+and checked byte for byte before the program reports success.
 
 ## Files
 
